@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>вероятно · путь новичка</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<div class="stage">
+  <aside class="panel" aria-label="Панель ведущего"><div class="pin" id="pin">
+    <div class="brand"><i></i><b>вероятно</b><button class="restart" id="restart" type="button">Начать заново</button></div>
+    <div class="now" aria-live="polite"><small>Сейчас на экране</small><b id="nowId">3.0 · Заставка</b><span id="nowNote"></span></div>
+    <ol class="chapters" id="chapters"></ol>
+    <div class="ctl" id="opts">
+      <div class="opt" data-for="win"><small>Итог матча Реал — Барселона</small><div class="seg" id="optWin" style="grid-template-columns:repeat(3,1fr)"><button class="on" data-v="1">Выиграл</button><button data-v="0">Не выиграл</button><button data-v="v">Отменён</button></div></div>
+      <div class="opt" data-for="kyc"><small>Проверка личности</small><div class="seg" id="optKyc" style="grid-template-columns:repeat(3,1fr)"><button class="on" data-v="ok">Одобрена</button><button data-v="declined">Отказ</button><button data-v="u21">Младше 21</button></div></div>
+      <div class="opt" data-for="pay"><small>Оплата картой</small><div class="seg" id="optPay"><button class="on" data-v="0">Проходит</button><button data-v="1">Отклонена</button></div></div>
+      <div class="opt" data-for="mult"><small>Множитель при покупке</small><div class="seg" id="optMult"><button class="on" data-v="0">Стабилен</button><button data-v="1">Меняется</button></div></div>
+      <div class="opt" data-for="hres"><small>Итоги на «Рынках»</small><div class="seg" id="optRes" style="grid-template-columns:repeat(3,1fr)"><button data-v="0">Нет</button><button class="on" data-v="3">Три</button><button data-v="8">Восемь</button></div></div>
+      <div class="opt" data-for="hdeck"><small>Колода дня</small><div class="seg" id="optDeck"><button class="on" data-v="new">Новая</button><button data-v="done">Пройдена</button></div></div>
+      <div class="opt" data-for="key"><small>Ключ входа на телефоне</small><div class="seg" id="optKey"><button class="on" data-v="0">Есть</button><button data-v="1">Нет</button></div></div>
+      <div class="opt" data-for="face"><small>Face ID</small><div class="seg" id="optFace"><button class="on" data-v="0">Узнаёт</button><button data-v="1">Не узнаёт</button></div></div>
+      <div class="opt" data-for="glare"><small>Фото паспорта</small><div class="seg" id="optGlare"><button class="on" data-v="0">Читается</button><button data-v="1">С бликом</button></div></div>
+    </div>
+    <div class="pbtn lime" id="done" hidden>Путь пройден целиком</div>
+  </div><div class="pscr" id="pbar" aria-hidden="true"><i></i></div></aside>
+  <div class="device-wrap"><div class="device"><div class="phone" id="phone"><div class="island"></div></div></div></div>
+</div>
+<script src="app.js"></script>
+
+</body></html>
